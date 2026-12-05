@@ -1,0 +1,664 @@
+﻿.booking-page {
+  padding-top: 32px;
+}
+
+.booking-heading {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.booking-heading h1 {
+  margin-top: 9px;
+  font-family: Manrope, sans-serif;
+  font-size: clamp(32px, 4vw, 44px);
+  letter-spacing: -.06em;
+}
+
+.booking-heading > p {
+  margin-top: 9px;
+  color: #566e9e;
+  font-size: 13px;
+}
+
+.booking-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(285px, .75fr);
+  align-items: start;
+  gap: 22px;
+}
+
+.booking-main {
+  display: grid;
+  gap: 15px;
+}
+
+.booking-step,
+.booking-summary,
+.booking-success {
+  border: 1px solid #e2e5eb;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.booking-step {
+  padding: 24px;
+}
+
+.step-heading {
+  display: flex;
+  align-items: start;
+  gap: 13px;
+  margin-bottom: 19px;
+}
+
+.step-number {
+  display: grid;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 11px;
+  color: #172033;
+  background: #e9edf5;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.step-heading h2 {
+  color: #172033;
+  font-family: Manrope, sans-serif;
+  font-size: 16px;
+  letter-spacing: -.03em;
+}
+
+.step-heading p {
+  margin-top: 5px;
+  color: #172033;
+  font-size: 11px;
+}
+
+.booking-doctors {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.booking-doctor {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  border: 1px solid #e6e8ed;
+  border-radius: 11px;
+  padding: 9px;
+  color: #172033;
+  background: #fff;
+  text-align: left;
+  transition: border-color 150ms ease, background 150ms ease;
+}
+
+.booking-doctor.selected {
+  border-color: #5b75a9;
+  background: #f1f3f8;
+  box-shadow: 0 0 0 2px #5b75a918;
+}
+
+.booking-doctor > img {
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.booking-doctor-info {
+  display: grid;
+  flex: 1;
+  gap: 4px;
+  overflow: hidden;
+}
+
+.booking-doctor-info strong {
+  overflow: hidden;
+  font-size: 10px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.booking-doctor-info small {
+  color: #172033;
+  font-size: 9px;
+}
+
+.booking-doctor-fee {
+  color: #172033;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.date-picker {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.date-option {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  border: 1px solid #e6e8ed;
+  border-radius: 11px;
+  padding: 11px 5px;
+  color: #172033;
+  background: #fff;
+}
+
+.date-option.selected {
+  border-color: #15387d;
+  color: #172033;
+  background: #15387d;
+}
+
+.date-option span,
+.date-option small {
+  font-size: 9px;
+}
+
+.date-option strong {
+  font-family: Manrope, sans-serif;
+  font-size: 20px;
+}
+
+.time-slots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.time-slot {
+  min-height: 34px;
+  border: 1px solid #e3e6eb;
+  border-radius: 8px;
+  padding: 0 12px;
+  color: #172033;
+  background: #fff;
+  font-size: 10px;
+}
+
+.time-slot.selected {
+  border-color: #15387d;
+  color: #172033;
+  background: #eaeef5;
+}
+
+.slot-hint {
+  margin-top: 10px;
+  color: #172033;
+  font-size: 10px;
+}
+
+.patient-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+}
+
+.patient-fields label,
+.admin-doctor-form label {
+  display: grid;
+  gap: 7px;
+  color: #172033;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.patient-fields input,
+.admin-doctor-form input,
+.admin-doctor-form select {
+  width: 100%;
+  min-height: 42px;
+  border: 1px solid #e3e6eb;
+  border-radius: 9px;
+  padding: 0 11px;
+  color: #172033;
+  background: #fff;
+  font-size: 11px;
+}
+
+.booking-summary {
+  position: sticky;
+  top: 20px;
+  padding: 22px;
+}
+
+.booking-summary h2 {
+  margin-top: 7px;
+  color: #172033;
+  font-family: Manrope, sans-serif;
+  font-size: 18px;
+  letter-spacing: -.04em;
+}
+
+.summary-doctor {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin: 21px 0 17px;
+  border-bottom: 1px solid #edeef1;
+  padding-bottom: 17px;
+}
+
+.summary-doctor img {
+  width: 48px;
+  height: 48px;
+  border-radius: 11px;
+  object-fit: cover;
+}
+
+.summary-doctor div {
+  display: grid;
+  gap: 5px;
+}
+
+.summary-doctor strong {
+  color: #172033;
+  font-size: 11px;
+}
+
+.summary-doctor span,
+.summary-line span {
+  color: #172033;
+  font-size: 10px;
+}
+
+.summary-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 14px 0;
+}
+
+.summary-line strong {
+  color: #172033;
+  font-size: 10px;
+  text-align: right;
+}
+
+.summary-total {
+  margin-top: 18px;
+  border-top: 1px solid #edeef1;
+  padding-top: 16px;
+}
+
+.summary-total strong {
+  color: #172033;
+  font-size: 16px;
+}
+
+.summary-submit {
+  width: 100%;
+  margin-top: 11px;
+}
+
+.summary-reassurance {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 20px;
+  border-radius: 10px;
+  padding: 11px;
+  background: #f3f5f8;
+}
+
+.summary-reassurance img {
+  width: 23px;
+  height: 23px;
+}
+
+.summary-reassurance strong {
+  color: #172033;
+  font-size: 10px;
+}
+
+.summary-reassurance small {
+  color: #172033;
+  font-size: 9px;
+}
+
+.summary-back {
+  margin-top: 13px;
+  font-size: 10px;
+}
+
+.summary-empty {
+  margin-top: 15px;
+  color: #172033;
+  font-size: 12px;
+}
+
+.booking-success {
+  max-width: 620px;
+  margin: 34px auto;
+  padding: 48px 45px;
+  text-align: center;
+}
+
+.success-mark {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 20px;
+  place-items: center;
+  border-radius: 50%;
+  color: #172033;
+  background: #4969a9;
+  box-shadow: 0 0 0 9px #e5eaf4;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.booking-success h2 {
+  margin-top: 12px;
+  color: #172033;
+  font-family: Manrope, sans-serif;
+  font-size: 28px;
+  letter-spacing: -.055em;
+}
+
+.booking-success > p {
+  max-width: 420px;
+  margin: 12px auto 0;
+  color: #172033;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.booking-success > p strong {
+  color: #172033;
+}
+
+.success-details {
+  display: grid;
+  gap: 4px;
+  margin: 22px auto 0;
+  border-radius: 10px;
+  padding: 13px;
+  background: #f3f5f8;
+}
+
+.success-details span {
+  color: #172033;
+  font-size: 10px;
+}
+
+.success-details strong {
+  color: #172033;
+  font-size: 12px;
+}
+
+.payment-receipt-note {
+  display: grid;
+  gap: 5px;
+  margin: 12px auto 0;
+  border: 1px solid #e5e8ee;
+  border-radius: 10px;
+  padding: 12px;
+  background: #fbfcfd;
+}
+
+.payment-receipt-note strong {
+  color: #172033;
+  font-size: 10px;
+}
+
+.payment-receipt-note span,
+.payment-receipt-note small {
+  overflow-wrap: anywhere;
+  color: #172033;
+  font-size: 9px;
+}
+
+.payment-receipt-note small {
+  color: #172033;
+}
+
+.success-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 23px;
+}
+
+@media (max-width: 850px) {
+  .booking-layout {
+    grid-template-columns: minmax(0, 1.3fr) minmax(250px, .8fr);
+    gap: 14px;
+  }
+
+  .booking-step {
+    padding: 19px;
+  }
+}
+
+@media (max-width: 680px) {
+  .booking-page {
+    padding-top: 18px;
+  }
+
+  .booking-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-summary {
+    position: static;
+    grid-row: 1;
+  }
+
+  .booking-doctors {
+    grid-template-columns: 1fr;
+  }
+
+  .patient-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-success {
+    margin: 15px auto;
+    padding: 38px 21px;
+  }
+
+  .booking-success h2 {
+    font-size: 24px;
+  }
+}
+
+.booking-page {
+  animation: booking-arrive 420ms cubic-bezier(.22, 1, .36, 1) both;
+}
+
+.booking-step,
+.booking-summary,
+.booking-success {
+  border-color: #d9dee8;
+  box-shadow: 0 10px 28px rgb(20 39 43 / 5%);
+}
+
+.step-number {
+  color: #172033;
+  background: linear-gradient(145deg, #ffedd5, #fee2e2);
+  box-shadow: inset 0 0 0 1px rgb(239 68 68 / 7%);
+}
+
+.booking-doctor,
+.date-option,
+.time-slot {
+  transition:
+    transform 180ms cubic-bezier(.22, 1, .36, 1),
+    border-color 180ms ease,
+    background 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.booking-doctor:hover,
+.date-option:hover,
+.time-slot:hover {
+  transform: translateY(-2px);
+  border-color: #8aa0cb;
+}
+
+.booking-doctor.selected,
+.date-option.selected,
+.time-slot.selected {
+  border-color: #08307f;
+}
+
+.date-option.selected {
+  background: linear-gradient(145deg, #f97316, #ef4444);
+  box-shadow: 0 10px 22px rgb(239 68 68 / 18%);
+}
+
+.success-mark {
+  background: linear-gradient(145deg, #fb923c, #dc2626);
+  box-shadow: 0 0 0 9px #e3e8f1, 0 10px 24px rgb(239 68 68 / 14%);
+  animation: success-pop 520ms cubic-bezier(.22, 1, .36, 1) both;
+}
+
+@keyframes booking-arrive {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes success-pop {
+  0% {
+    opacity: 0;
+    transform: scale(.45) rotate(-12deg);
+  }
+
+  70% {
+    transform: scale(1.08) rotate(3deg);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0);
+  }
+}
+
+.booking-page :is(
+  h1,
+  h2,
+  h3,
+  strong,
+  label,
+  .booking-doctor,
+  .date-option,
+  .time-slot,
+  .summary-line,
+  .text-button
+) {
+  color: #3f302e !important;
+}
+
+.booking-page :is(
+  p,
+  small,
+  .booking-heading > p,
+  .step-heading p,
+  .booking-doctor-info small,
+  .booking-doctor-fee,
+  .summary-line span,
+  .summary-doctor span,
+  .slot-hint,
+  .success-details span,
+  .payment-receipt-note span,
+  .payment-receipt-note small
+) {
+  color: #725e59 !important;
+}
+
+.booking-page .eyebrow {
+  color: #a8472a !important;
+}
+
+.booking-page .success-mark {
+  color: #fff !important;
+}
+
+.booking-page :is(.button-primary, .summary-submit, .success-actions .button) {
+  color: #fff !important;
+}
+
+.booking-page :is(.button-primary, .summary-submit, .success-actions .button) :is(span, strong) {
+  color: inherit !important;
+}
+
+.booking-page .date-option.selected {
+  color: #7c2d12 !important;
+}
+
+.booking-page .date-option.selected :is(span, strong, small) {
+  color: #7c2d12 !important;
+}
+
+.app[data-theme='dark'] .booking-page :is(
+  h1,
+  h2,
+  h3,
+  strong,
+  label,
+  .booking-doctor,
+  .date-option,
+  .time-slot,
+  .summary-line,
+  .text-button
+) {
+  color: #fff1e9 !important;
+}
+
+.app[data-theme='dark'] .booking-page :is(
+  p,
+  small,
+  .booking-heading > p,
+  .step-heading p,
+  .booking-doctor-info small,
+  .booking-doctor-fee,
+  .summary-line span,
+  .summary-doctor span,
+  .slot-hint,
+  .success-details span,
+  .payment-receipt-note span,
+  .payment-receipt-note small
+) {
+  color: #e7c9bd !important;
+}
+
+.app[data-theme='dark'] .booking-page .eyebrow {
+  color: #fdba74 !important;
+}
+
+.app[data-theme='dark'] .booking-page .success-mark {
+  color: #fff !important;
+}
+
+.app[data-theme='dark'] .booking-page :is(.button-primary, .summary-submit, .success-actions .button) {
+  color: #fff !important;
+}
+
+.app[data-theme='dark'] .booking-page :is(.button-primary, .summary-submit, .success-actions .button) :is(span, strong) {
+  color: inherit !important;
+}
+
+.app[data-theme='dark'] .booking-page .date-option.selected,
+.app[data-theme='dark'] .booking-page .date-option.selected :is(span, strong, small) {
+  color: #fff7ed !important;
+}
